@@ -1,0 +1,15 @@
+
+{
+  "name": "oblivion-247-bot",
+  "version": "1.0.0",
+  "description": "OBLIVION Minecraft Bedrock Telegram Bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "bedrock-protocol": "^3.48.0",
+    "dotenv": "^16.4.7"
+  }
+}
